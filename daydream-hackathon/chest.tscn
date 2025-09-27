@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://cpoxngb5k87dd"]
+
+[ext_resource type="Script" uid="uid://cdg630svaiiju" path="res://chest.gd" id="1_8uwsg"]
+[ext_resource type="Texture2D" uid="uid://dno8jb0ripn0m" path="res://Bronze chest.png" id="1_twpm2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_twpm2"]
+size = Vector2(63, 58)
+
+[node name="Chest" type="Area2D"]
+script = ExtResource("1_8uwsg")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(650, 136)
+texture = ExtResource("1_twpm2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(652, 155)
+shape = SubResource("RectangleShape2D_twpm2")
